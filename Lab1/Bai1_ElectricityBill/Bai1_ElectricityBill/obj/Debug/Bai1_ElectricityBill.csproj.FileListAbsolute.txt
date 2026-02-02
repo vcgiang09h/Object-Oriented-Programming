@@ -1,0 +1,7 @@
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\bin\Debug\Bai1_ElectricityBill.exe.config
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\bin\Debug\Bai1_ElectricityBill.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\bin\Debug\Bai1_ElectricityBill.pdb
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\obj\Debug\Bai1_ElectricityBill.csproj.AssemblyReference.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\obj\Debug\Bai1_ElectricityBill.csproj.CoreCompileInputs.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\obj\Debug\Bai1_ElectricityBill.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai1_ElectricityBill\Bai1_ElectricityBill\obj\Debug\Bai1_ElectricityBill.pdb
