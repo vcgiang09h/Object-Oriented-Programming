@@ -1,0 +1,7 @@
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\bin\Debug\Bai3_TinhViTrung.exe.config
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\bin\Debug\Bai3_TinhViTrung.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\bin\Debug\Bai3_TinhViTrung.pdb
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\obj\Debug\Bai3_TinhViTrung.csproj.AssemblyReference.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\obj\Debug\Bai3_TinhViTrung.csproj.CoreCompileInputs.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\obj\Debug\Bai3_TinhViTrung.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai3_TinhViTrung\Bai3_TinhViTrung\obj\Debug\Bai3_TinhViTrung.pdb

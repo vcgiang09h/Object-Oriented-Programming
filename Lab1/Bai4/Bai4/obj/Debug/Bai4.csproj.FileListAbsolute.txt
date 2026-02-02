@@ -1,0 +1,7 @@
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\bin\Debug\Bai4.exe.config
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\bin\Debug\Bai4.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\bin\Debug\Bai4.pdb
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\obj\Debug\Bai4.csproj.AssemblyReference.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\obj\Debug\Bai4.csproj.CoreCompileInputs.cache
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\obj\Debug\Bai4.exe
+G:\H\STUDY\Object-Oriented-Programming\Lab1\Bai4\Bai4\obj\Debug\Bai4.pdb
